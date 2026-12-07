@@ -9,9 +9,14 @@
 // @grant        none
 // @run-at       document-idle
 // @license      GNU General Public License v3.0
-// @downloadURL https://update.greasyfork.org/scripts/567949/Claude%20Inline%20Usage%20Tracker.user.js
-// @updateURL https://update.greasyfork.org/scripts/567949/Claude%20Inline%20Usage%20Tracker.meta.js
+// @downloadURL  https://raw.githubusercontent.com/Satejp10/Claude-Inline-Usage-Tracker/main/claude-inline-usage-tracker.user.js
+// @updateURL    https://raw.githubusercontent.com/Satejp10/Claude-Inline-Usage-Tracker/main/claude-inline-usage-tracker.user.js
+// @homepageURL  https://github.com/Satejp10/Claude-Inline-Usage-Tracker
 // ==/UserScript==
+
+// Original script by Tianyi Zhang (LMFuture) ("Niko"), GPL-3.0:
+//   https://greasyfork.org/en/scripts/567949-claude-inline-usage-tracker
+// Unofficial patch (3.0.11) by Satejp10, made with AI tools. Use at your own risk.
 
 // 3.0.11 fixes:
 //  - claude.ai dropped/renamed its raw-HSL design tokens (--brand-000, --text-100,
